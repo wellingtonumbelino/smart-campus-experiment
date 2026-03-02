@@ -1,0 +1,7 @@
+0.001: (start_campus_operating)  [15.000]
+1.001: (turn_on_light bl1_sl1 bl1_sl1_l2)  [2.000]
+1.001: (turn_on_light bl1_sl1 bl1_sl1_l1)  [2.000]
+1.001: (turn_on_air_conditioner bl1_sl1 bl1_sl1_ac1)  [2.000]
+15.001: (turn_off_light bl1_sl1 bl1_sl1_l2)  [1.000]
+15.001: (turn_off_light bl1_sl1 bl1_sl1_l1)  [1.000]
+15.001: (turn_off_air_conditioner bl1_sl1 bl1_sl1_ac1)  [1.000]
